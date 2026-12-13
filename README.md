@@ -11,10 +11,11 @@ A deep-learning system that forecasts **maximum temperature, minimum temperature
 A Streamlit dashboard lets you explore forecasts by district and taluka, test what-if scenarios and check how well
 extreme heat and heavy rain were caught.
 
-<!--
-Add screenshots here once taken (save them in docs/images/):
-![Map view](docs/images/map_view.png)
--->
+![Map view: next-day maximum temperature by district](docs/images/map_view.jpg)
+
+| Extreme events | Results against the baselines |
+|---|---|
+| ![Very hot days by district](docs/images/extreme_events.jpg) | ![Error compared with simple baselines](docs/images/results.jpg) |
 
 ## Results
 
