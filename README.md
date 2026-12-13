@@ -14,7 +14,9 @@ extreme heat and heavy rain were caught.
 ### Map View
 Next-day forecast by district, with forecast against actual over time.
 
-![Map view: next-day maximum temperature by district and a forecast-versus-actual chart](docs/images/map_view.jpg)
+![Map view: next-day maximum temperature by district](docs/images/map_view.jpg)
+
+![Forecast against actual maximum temperature over 30 days](docs/images/forecast_vs_actual.jpg)
 
 ### What-If Scenario
 Change yesterday's weather and see how the forecast responds.
