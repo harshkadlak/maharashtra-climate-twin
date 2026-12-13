@@ -11,29 +11,11 @@ A deep-learning system that forecasts **maximum temperature, minimum temperature
 A Streamlit dashboard lets you explore forecasts by district and taluka, test what-if scenarios and check how well
 extreme heat and heavy rain were caught.
 
-### Map View
-Next-day forecast by district, with forecast against actual over time.
-
-![Map view: next-day maximum temperature by district](docs/images/map_view.jpg)
+![Next-day maximum temperature by district](docs/images/map_view.jpg)
 
 ![Forecast against actual maximum temperature over 30 days](docs/images/forecast_vs_actual.jpg)
 
-### What-If Scenario
-Change yesterday's weather and see how the forecast responds.
-
-![What-If: change in maximum temperature if yesterday had been 2 °C warmer](docs/images/what_if.jpg)
-
-### Extreme Events
-Very hot and heavy-rain days, and whether the forecast caught them.
-
-![Extreme events: very hot days by district in 2024](docs/images/extreme_events.jpg)
-
-### Results & Models
-Scores against simple baselines, and how the model improved.
-
-![Results: error compared with simple baselines](docs/images/results.jpg)
-
-![Model history: error at each step of the build](docs/images/model_history.jpg)
+![Error compared with simple baselines](docs/images/results.jpg)
 
 ## Results
 
