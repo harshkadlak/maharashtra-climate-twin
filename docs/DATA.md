@@ -32,8 +32,8 @@ ui_ready_bundle/
 
 The bundle is about 0.5 GB, so it is kept out of the repository (`.gitignore`) and published as a release asset:
 
-**Download:** [`ui_ready_bundle.zip`](https://github.com/Kylekad26/Maharashtra-Digital-Climate-Twin/releases/latest/download/ui_ready_bundle.zip)
-(from the [latest release](https://github.com/Kylekad26/Maharashtra-Digital-Climate-Twin/releases/latest)). Unzip it in the project root.
+**Download:** [`ui_ready_bundle.zip`](https://github.com/harshkadlak/maharashtra-climate-twin/releases/latest/download/ui_ready_bundle.zip)
+(from the [latest release](https://github.com/harshkadlak/maharashtra-climate-twin/releases/latest)). Unzip it in the project root.
 
 The trained weights (`model.pt`) live only in the bundle. To build your own bundle instead, see the [rebuild guide](REBUILD.md).
 

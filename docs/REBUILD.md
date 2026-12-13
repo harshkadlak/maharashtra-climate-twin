@@ -1,6 +1,6 @@
 # Rebuild guide: reproducing the system without the bundle
 
-The quickest route is to download `ui_ready_bundle.zip` from the [latest release](https://github.com/Kylekad26/Maharashtra-Digital-Climate-Twin/releases/latest)
+The quickest route is to download `ui_ready_bundle.zip` from the [latest release](https://github.com/harshkadlak/maharashtra-climate-twin/releases/latest)
 ([setup guide](SETUP.md)). This guide is for building the pieces yourself.
 
 ## What you can and cannot reproduce

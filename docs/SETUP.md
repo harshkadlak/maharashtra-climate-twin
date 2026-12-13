@@ -10,8 +10,8 @@
 ## Install
 
 ```bash
-git clone https://github.com/Kylekad26/Maharashtra-Digital-Climate-Twin.git
-cd Maharashtra-Digital-Climate-Twin
+git clone https://github.com/harshkadlak/maharashtra-climate-twin.git
+cd maharashtra-climate-twin
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install torch --index-url https://download.pytorch.org/whl/cpu   # small CPU build
@@ -20,8 +20,8 @@ pip install -r requirements.txt
 
 ## Add the bundle
 
-Download `ui_ready_bundle.zip` from the [latest release](https://github.com/Kylekad26/Maharashtra-Digital-Climate-Twin/releases/latest)
-and unzip it in the project root (Linux/macOS: `curl -L -o ui_ready_bundle.zip https://github.com/Kylekad26/Maharashtra-Digital-Climate-Twin/releases/latest/download/ui_ready_bundle.zip && unzip ui_ready_bundle.zip`).
+Download `ui_ready_bundle.zip` from the [latest release](https://github.com/harshkadlak/maharashtra-climate-twin/releases/latest)
+and unzip it in the project root (Linux/macOS: `curl -L -o ui_ready_bundle.zip https://github.com/harshkadlak/maharashtra-climate-twin/releases/latest/download/ui_ready_bundle.zip && unzip ui_ready_bundle.zip`).
 You should end up with:
 
 ```
